@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 294｜Tiny Private Sign: keeps the photo and leaves only one tiny black-and-white private symbol in a page that is about 80–95% blank — one head outline, one body posture, one gesture, or the single relationship between people, a person and an animal, or a person and a key object, compressed into one mark, with all scenery and secondary things removed. Hesitant, scratchy, repeated gestural ink lines that overshoot, stop and stay unclosed, dense only at the one emotional knot and quiet everywhere else, with only a faint low-resolution scan or photocopy feel. Black, grey and paper white by default, at most one tiny accent colour from the photo, and often no text at all, or a single tiny word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-294 or asks for a tiny monochrome gestural doodle, minimal private symbol or almost-empty-page mark from a photo.",
-  "short_description": "极小私符：只留一枚极小的黑白手势线符号，八成以上是空白，几乎无字",
+  "short_description": "一小团黑线·粗笔反复描边·空白草稿纸：只留一枚极小的黑白手势线符号，八成以上是空白，几乎无字",
   "zh-CN": {
-    "name": "极小私符",
+    "name": "一小团黑线·粗笔反复描边·空白草稿纸",
+    "old_name": "极小私符",
+    "open": "白纸中间只有一小团黑线，四周大片空着。整张原图，就这么缩成了一枚小记号。",
+    "points": [
+      {
+        "title": "黑线团领着酒往杯里掉",
+        "text": "倒香槟那张，香槟正从斜着的瓶口往杯里倒。它把瓶肩那圈黑环涂成了黑团，你的眼睛会先落在上面，再顺着细瓶颈滑到瓶口，跟着酒柱掉进底下的杯口。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "铁夹子给烤网支起了腿",
+        "text": "炭火烤肉那张，炉身没画，铁网和两堆肉就这么悬在半空。翻肉的铁夹子挂在网角，倒V形那么一撑，居然成了支架，活像烤网的两条细腿。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "白纸空出八九成，那一小块怎么才不显得单薄？把线条堆在关键处就行。写提示词的时候，先把主体缩小，在关键的地方反复描边把线画密，外缘把笔断开。密的地方把力气聚住了，小涂鸦就撑得住纸面。",
+    "trick_prompt": "极简黑白涂鸦，微纹理大白纸上画极小主体，留白八成以上；粗糙黑笔在核心处反复描边加密，外缘简略断笔，保留草图感。",
+    "when": "挑动作干脆或者轮廓鲜明的照片来用：伸手指挥的人、倒酒的瓶口，或者一排领带。",
     "tagline": "从照片里只留下一枚极小的黑白私人符号，空白占掉绝大部分画面。",
     "look": "原照片保留；设计部分约八成到九成五是空白，只留一个最不能忘的轮廓、姿态或关系：一个头部轮廓、一种身体弯曲、两个人之间的距离，或人与动物、人与关键物件的一处连接。风景、家具、建筑和次要物件全部消失，五官不是重点时可以不画。线条犹豫、粗糙、反复描、偏出轮廓、突然停住、不闭合，只在情绪最集中的一处纠缠加重，其余地方极安静。默认只有黑、灰和纸白，最多一处很小的强调色，底下只有极弱的低清扫描或复印感。通常完全不写字，至多一个极小的字或符号。",
     "traits": [
