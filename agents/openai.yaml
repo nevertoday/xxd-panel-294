@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 294"
   short_description: "一小团黑线·粗笔反复描边·空白草稿纸：只留一枚极小的黑白手势线符号，八成以上是空白，几乎无字"
-  default_prompt: "Use $xxd-panel-294 to turn my photo into Tiny Private Sign artwork."
+  default_prompt: "Use $xxd-panel-294 to turn my photo into Knot of Black Lines artwork."

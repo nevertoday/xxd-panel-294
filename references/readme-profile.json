@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 294｜Tiny Private Sign: keeps the photo and leaves only one tiny black-and-white private symbol in a page that is about 80–95% blank — one head outline, one body posture, one gesture, or the single relationship between people, a person and an animal, or a person and a key object, compressed into one mark, with all scenery and secondary things removed. Hesitant, scratchy, repeated gestural ink lines that overshoot, stop and stay unclosed, dense only at the one emotional knot and quiet everywhere else, with only a faint low-resolution scan or photocopy feel. Black, grey and paper white by default, at most one tiny accent colour from the photo, and often no text at all, or a single tiny word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-294 or asks for a tiny monochrome gestural doodle, minimal private symbol or almost-empty-page mark from a photo.",
+  "skill_description": "XXD Panel 294｜Knot of Black Lines: keeps the photo and leaves only one tiny black-and-white private symbol in a page that is about 80–95% blank — one head outline, one body posture, one gesture, or the single relationship between people, a person and an animal, or a person and a key object, compressed into one mark, with all scenery and secondary things removed. Hesitant, scratchy, repeated gestural ink lines that overshoot, stop and stay unclosed, dense only at the one emotional knot and quiet everywhere else, with only a faint low-resolution scan or photocopy feel. Black, grey and paper white by default, at most one tiny accent colour from the photo, and often no text at all, or a single tiny word. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-294 or asks for a tiny monochrome gestural doodle, minimal private symbol or almost-empty-page mark from a photo.",
   "short_description": "一小团黑线·粗笔反复描边·空白草稿纸：只留一枚极小的黑白手势线符号，八成以上是空白，几乎无字",
   "zh-CN": {
     "name": "一小团黑线·粗笔反复描边·空白草稿纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Tiny Private Sign",
+    "name": "Knot of Black Lines · Repeated Outlining · Blank Draft Paper",
+    "old_name": "Tiny Private Sign",
+    "open": "There's just a tiny knot of black lines in the middle of the white paper, with wide empty space all around it. The original photo is reduced to a single little mark.",
+    "points": [
+      {
+        "title": "A knot of black lines leads the champagne into the glass",
+        "text": "In the champagne image, champagne pours from a tilted bottle neck into a glass. The black ring around the bottle's shoulder becomes a dense knot of ink. Your eye lands there first, then slips along the bottle's slender neck to the opening and follows the stream down into the glass below.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "The tongs give the grill a pair of legs",
+        "text": "In the charcoal-grill image, the body of the grill is gone; only the wire rack and two piles of meat hang in mid-air. The tongs used to turn the meat dangle from a corner of the rack. Their inverted V props it up like a pair of thin legs.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "When 80–90% of the white paper is left empty, how do you stop that little mark from looking flimsy? Build up the lines where they matter. In your prompt, make the subject small first, then retrace the key areas to pack the lines in, and leave the outer edges sketchy, with a few broken strokes. The dense lines gather the weight in one place, giving the little doodle enough presence on the page.",
+    "trick_prompt": "Minimal black-and-white doodle, a tiny subject on a large sheet of subtly textured white paper, over 80% empty space; rough black pen lines retraced and thickened at the core, with sparse broken strokes at the edges, keeping a sketchbook feel.",
+    "when": "Try it with photos of a decisive gesture or a bold outline: someone pointing to give directions, a bottle pouring a drink, or a row of ties.",
     "tagline": "Keeps just one tiny black-and-white private symbol from your photo, on a page that is almost entirely blank.",
     "look": "Your photo stays; about 80 to 95 per cent of the design is empty, with only the one outline, posture or relationship you could not forget: a head shape, a bend of the body, the distance between two people, or the single point where a person meets an animal or an object. Scenery, furniture, buildings and side objects all disappear, and faces may have no features at all. The lines are hesitant and scratchy, repeated, overshooting, stopping short and left unclosed, tangled and heavier only at the one emotional knot and very quiet elsewhere. It is black, grey and paper white by default, with at most one tiny accent colour and only a faint low-resolution scan or photocopy feel. Usually there is no text, or a single tiny word or sign.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "ごく小さな私の記号",
-    "tagline": "写真から、白黒のごく小さな私的な記号をひとつだけ残し、画面のほとんどを余白にします。",
+    "name": "小さな黒線のかたまり・太線の重ね描き・白いスケッチ用紙",
+    "old_name": "ごく小さな私の記号",
+    "open": "白い紙の真ん中に、小さな黒い線のかたまりがひとつ。まわりは大きく空いています。元の写真全体が、こんな小さな印に縮まったようです。",
+    "points": [
+      {
+        "title": "黒い線のかたまりが、視線をグラスへ導く",
+        "text": "シャンパンを注ぐ絵では、傾いた瓶の口からシャンパンがグラスへ注がれています。瓶の首の付け根にある黒い帯は、黒いかたまりのように塗られています。まずそこに目が止まり、それから細い首に沿って瓶口へすべり、酒の流れを追って、下にあるグラスの口へ視線が移ります。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "トングが焼き網の脚になる",
+        "text": "炭火焼き肉の絵では、炉の本体は描かず、焼き網と肉の山2つだけが、宙に浮いています。肉を返すトングは網の角に掛かり、逆V字に開いて支えています。まるで焼き網の細い脚のようです。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "白い紙の8〜9割を空けると、小さなひとかたまりが寂しく見えそうです。どうすればいいでしょう。線を大事なところに重ねて描けば大丈夫です。プロンプトを書くときは、まず主役を小さくし、要所を太い線で何度もなぞって線を密にし、外側はところどころ線を切ります。線が密なところに力が集まり、小さな落書きでも紙の上で存在感が出ます。",
+    "trick_prompt": "ミニマルな白黒の落書き。微細な質感のある大きな白い紙に、ごく小さな主役を描く。余白は8割以上。黒ペンで粗い線を引き、中心部分を何度もなぞって線を密にし、外縁は簡略に描き、ところどころ線を途切れさせ、スケッチ感を残す。",
+    "when": "動きがきびきびしていたり、輪郭がはっきりした写真に向いています。手を伸ばして指示する人、酒を注ぐ瓶口、あるいは一列のネクタイなどです。",
+    "tagline": "写真からごく小さな白黒の個人的な記号をひとつだけ残し、画面のほとんどを余白にします。",
     "look": "元の写真は残し、デザイン部分はおよそ八割から九割五分が余白で、忘れられない輪郭、姿勢、関係をひとつだけ残します。頭の輪郭、体の曲がり、二人のあいだの距離、人と動物や大事な物が触れ合う一点などです。風景、家具、建物、脇役の物はすべて消え、顔が要でなければ目鼻も描きません。線はためらいがちでざらつき、何度もなぞられ、輪郭からはみ出し、急に止まり、閉じきりません。感情がいちばん集まる一か所だけが絡み合って濃くなり、ほかはとても静かです。基本は黒、グレー、紙の白だけで、差し色はあってもごく小さな一か所、下地には低解像度のスキャンやコピーのような感触がかすかにあるだけです。文字はたいていなく、あってもごく小さな一字か記号ひとつです。",
     "traits": [
       "白黒のジェスチャー線",
-      "主役は画面の約一割",
-      "ほぼ文字なし",
-      "広大な余白",
-      "関係の凝縮"
+      "主役は画面の約1割",
+      "文字はほとんどなし",
+      "大きな余白",
+      "関係性を圧縮"
     ],
     "good": [
       "関係そのものが物語になっている写真：抱き合う二人、手をつなぐ二人、見つめ合う二人、犬に寄りかかる人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "아주 작은 사적 부호",
-    "tagline": "사진에서 아주 작은 흑백 사적 부호 하나만 남기고, 화면 대부분을 여백으로 둡니다.",
+    "name": "작은 검은 선 뭉치 · 굵은 펜 겹선 · 빈 스케치 종이",
+    "old_name": "아주 작은 사적 부호",
+    "open": "하얀 종이 한가운데 작은 검은 선 뭉치 하나만 있고, 사방은 널찍하게 비어 있어요. 원본 사진 전체가 이렇게 작은 표식 하나로 줄어들었어요.",
+    "points": [
+      {
+        "title": "검은 선 뭉치가 샴페인을 잔으로 이끌어요",
+        "text": "샴페인을 따르는 그림에서는 비스듬한 병 입구에서 샴페인이 잔으로 흘러요. 병 어깨 부분의 검은 띠를 검은 선 뭉치처럼 칠해 두어서, 눈이 먼저 거기에 닿은 다음 가느다란 병목을 따라 입구로 미끄러지고, 샴페인이 흐르는 길을 따라 아래 잔의 입구까지 내려가요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "집게가 철망을 다리처럼 받쳐 줘요",
+        "text": "숯불구이 그림에서는 그릴 본체는 그리지 않고, 철망과 고기 두 무더기만 허공에 떠 있어요. 고기를 뒤집는 집게가 망 모서리에 걸려 있는데, 거꾸로 된 V자 모양으로 버티면서 어느새 받침대가 되었어요. 철망의 가느다란 다리 두 개처럼 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "하얀 종이를 80~90퍼센트 비워 두면, 작은 부분 하나가 어떻게 빈약해 보이지 않게 할 수 있을까요? 핵심 부분에 선을 쌓으면 돼요. 프롬프트를 쓸 때는 먼저 주인공을 작게 줄이고, 중요한 곳은 외곽선을 반복해 빽빽하게 그리고, 바깥 가장자리는 선을 끊어 주세요. 선이 빽빽한 곳에 힘이 모여서 작은 낙서도 종이 위에서 존재감을 드러내요.",
+    "trick_prompt": "미니멀한 흑백 낙서, 미세한 질감이 있는 큰 흰 종이 위에 아주 작은 주인공, 여백 80퍼센트 이상; 거친 검은 펜으로 핵심 부분의 외곽선을 반복해 빽빽하게 그리고, 바깥 가장자리는 간략하게 끊어 그리며, 스케치 느낌 유지.",
+    "when": "동작이 분명하거나 윤곽이 뚜렷한 사진에 써 보세요. 손을 뻗어 지시하는 사람, 술을 따르는 병 입구, 또는 넥타이가 한 줄로 늘어선 모습이 잘 어울려요.",
+    "tagline": "사진에서 아주 작은 흑백의 사적인 상징 하나만 남기고, 화면 대부분은 여백으로 비워 둬요.",
     "look": "원본 사진은 남기고, 디자인 부분은 약 80~95퍼센트가 비어 있으며 잊을 수 없는 윤곽, 자세, 관계 하나만 남습니다. 머리 윤곽 하나, 몸이 굽은 모양, 두 사람 사이의 거리, 사람과 동물이나 중요한 물건이 맞닿는 한 지점 같은 것입니다. 풍경, 가구, 건물, 부수적인 물건은 모두 사라지고, 얼굴이 핵심이 아니면 이목구비도 그리지 않습니다. 선은 머뭇거리고 거칠며, 여러 번 덧그리고, 윤곽을 벗어나고, 갑자기 멈추고, 닫히지 않습니다. 감정이 가장 모이는 한 곳만 엉키고 짙어지며 나머지는 아주 고요합니다. 기본은 검정, 회색, 종이 흰색뿐이고 강조색은 있어도 아주 작은 한 곳이며, 밑바탕에는 저해상도 스캔이나 복사 같은 느낌이 희미하게만 있습니다. 글자는 대개 없고, 있어도 아주 작은 글자나 기호 하나입니다.",
     "traits": [
       "흑백 제스처 선",
-      "주인공은 화면의 약 10분의 1",
-      "거의 글자 없음",
-      "광대한 여백",
-      "관계의 압축"
+      "주인공이 화면의 약 10퍼센트",
+      "글자가 거의 없음",
+      "넓고 큰 여백",
+      "관계를 압축한 구성"
     ],
     "good": [
       "관계 자체가 이야기인 사진: 껴안은 두 사람, 손잡은 두 사람, 마주 보는 두 사람, 개에게 기댄 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "الرمز الخاص الضئيل",
-    "tagline": "لا يُبقي من صورتك إلا رمزاً خاصاً ضئيلاً بالأبيض والأسود، على صفحة يكاد الفراغ يملؤها كلها.",
+    "name": "كتلة خطوط سوداء صغيرة · تكرار المحيط بخط عريض · ورقة مسودة فارغة",
+    "old_name": "الرمز الخاص الضئيل",
+    "open": "في وسط الورقة البيضاء كتلة صغيرة من الخطوط السوداء، وحولها مساحة واسعة فارغة. اختُزلت الصورة الأصلية كلها إلى علامة صغيرة كهذه.",
+    "points": [
+      {
+        "title": "كتلة الخطوط السوداء تقود الشراب إلى الكأس",
+        "text": "في صورة سكب الشمبانيا، تنساب الشمبانيا من فوهة زجاجة مائلة إلى كأس. تحوّلت الحلقة السوداء حول كتف الزجاجة إلى كتلة سوداء؛ فتقع العين عليها أولاً، ثم تنزلق على طول عنق الزجاجة الرفيع إلى الفوهة، وتتابع عمود الشراب وهو ينساب إلى فوهة الكأس في الأسفل.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "ملقط الحديد يسند شبكة الشواء",
+        "text": "في صورة الشواء على الفحم، لم يُرسم جسم الموقد؛ بقيت الشبكة وكومتان من اللحم معلّقتين في الهواء. يتدلّى ملقط تقليب اللحم عند زاوية الشبكة، ويسندها على هيئة حرف V مقلوب، كأنه ساقا الشبكة الرفيعتان.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "إذا تركت نحو ثمانية أو تسعة أعشار الورقة البيضاء فارغة، فكيف لا تبدو تلك البقعة الصغيرة واهنة؟ اجمع الخطوط في المواضع المهمة. عند كتابة الموجّه، صغّر العنصر الرئيسي أولاً، ثم كرّر تحديد محيطه في المواضع المهمة حتى تتكاثف الخطوط، واترك ضربات القلم متقطعة عند الحواف. هكذا تتركز القوة في الأجزاء الكثيفة، وتثبت الخربشة الصغيرة على مساحة الورقة.",
+    "trick_prompt": "خربشة بسيطة بالأبيض والأسود، عنصر رئيسي صغير جداً مرسوم على ورقة بيضاء كبيرة ذات ملمس خفيف، مع ترك أكثر من 80٪ من المساحة فارغة؛ قلم أسود خشن يكرّر تحديد المحيط ويكثّف الخطوط عند الجزء الأساسي، وضربات قلم مختصرة ومتقطعة عند الحواف، مع الحفاظ على إحساس المسودة.",
+    "when": "يناسب الصور ذات الحركة الحاسمة أو المحيط الواضح: شخص يشير بيده ويوجّه، أو فوهة زجاجة تسكب الشراب، أو صف من ربطات العنق.",
+    "tagline": "يحوّل الصورة إلى رمز شخصي صغير جداً بالأبيض والأسود، ويترك معظم الصفحة فارغاً.",
     "look": "تبقى صورتك، ويكون نحو ثمانين إلى خمسة وتسعين في المئة من التصميم فارغاً، فلا يبقى إلا خط أو وضعية أو علاقة واحدة لا تُنسى: هيئة رأس، أو انحناءة جسد، أو المسافة بين شخصين، أو النقطة الوحيدة التي يلتقي فيها شخص بحيوان أو بغرض مهم. تختفي المناظر والأثاث والمباني والأغراض الثانوية كلها، وقد يبقى الوجه بلا ملامح. الخطوط مترددة خشنة، يُعاد رسمها وتتجاوز الحدود وتتوقف فجأة وتبقى غير مغلقة، وتتشابك وتثقل في العقدة العاطفية الوحيدة وتهدأ تماماً في ما عداها. الألوان أسود ورمادي وأبيض الورق، مع لون إبراز واحد ضئيل جداً على الأكثر، ولا يظهر من ملمس المسح منخفض الدقة أو النسخ الضوئي إلا أثر خافت. غالباً لا يوجد نص، أو كلمة صغيرة واحدة أو علامة.",
     "traits": [
-      "خط إيمائي بالأبيض والأسود",
-      "العنصر نحو عُشر الصفحة",
-      "شبه بلا نص",
-      "فراغ شاسع",
-      "علاقة مضغوطة"
+      "خطوط إيمائية بالأبيض والأسود",
+      "العنصر الرئيسي يشغل نحو عُشر المساحة",
+      "يكاد يخلو من الكلمات",
+      "مساحة بيضاء شاسعة",
+      "اختزال العلاقات"
     ],
     "good": [
       "صور تكون العلاقة فيها هي الحكاية: شخصان يتعانقان أو يتشابكان بالأيدي أو يتقابلان، شخص يستند إلى كلب",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 294｜Tiny Private Sign
+# XXD Panel 294｜Knot of Black Lines · Repeated Outlining · Blank Draft Paper
 
 **Keeps just one tiny black-and-white private symbol from your photo, on a page that is almost entirely blank.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+There's just a tiny knot of black lines in the middle of the white paper, with wide empty space all around it. The original photo is reduced to a single little mark.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A knot of black lines leads the champagne into the glass"><br><strong>A knot of black lines leads the champagne into the glass</strong><br>In the champagne image, champagne pours from a tilted bottle neck into a glass. The black ring around the bottle's shoulder becomes a dense knot of ink. Your eye lands there first, then slips along the bottle's slender neck to the opening and follows the stream down into the glass below.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="The tongs give the grill a pair of legs"><br><strong>The tongs give the grill a pair of legs</strong><br>In the charcoal-grill image, the body of the grill is gone; only the wire rack and two piles of meat hang in mid-air. The tongs used to turn the meat dangle from a corner of the rack. Their inverted V props it up like a pair of thin legs.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When 80–90% of the white paper is left empty, how do you stop that little mark from looking flimsy? Build up the lines where they matter. In your prompt, make the subject small first, then retrace the key areas to pack the lines in, and leave the outer edges sketchy, with a few broken strokes. The dense lines gather the weight in one place, giving the little doodle enough presence on the page.
+
+Copy this line:
+
+> Minimal black-and-white doodle, a tiny subject on a large sheet of subtly textured white paper, over 80% empty space; rough black pen lines retraced and thickened at the core, with sparse broken strokes at the edges, keeping a sketchbook feel.
+
+**When to use it:** Try it with photos of a decisive gesture or a bold outline: someone pointing to give directions, a bottle pouring a drink, or a row of ties.
+
+**Formerly:** Tiny Private Sign<br>**Keywords:** Black-and-white gestural line · Subject about a tenth of the page · Almost no text · Vast whitespace · Relationship compressed
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 294 prompt.
 
-- **What it looks like:** Your photo stays; about 80 to 95 per cent of the design is empty, with only the one outline, posture or relationship you could not forget: a head shape, a bend of the body, the distance between two people, or the single point where a person meets an animal or an object. Scenery, furniture, buildings and side objects all disappear, and faces may have no features at all. The lines are hesitant and scratchy, repeated, overshooting, stopping short and left unclosed, tangled and heavier only at the one emotional knot and very quiet elsewhere. It is black, grey and paper white by default, with at most one tiny accent colour and only a faint low-resolution scan or photocopy feel. Usually there is no text, or a single tiny word or sign.
-- **Keywords:** Black-and-white gestural line · Subject about a tenth of the page · Almost no text · Vast whitespace · Relationship compressed
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
